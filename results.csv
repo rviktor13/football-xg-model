@@ -1,0 +1,5 @@
+model,log_loss,brier,roc_auc
+StatsBomb xG (referencia),0.2468,0.0692,0.8041
+Gradient boosting,0.2563,0.072,0.7831
+Logisztikus regresszió,0.2588,0.073,0.7819
+Konstans (átlag),0.3059,0.0831,0.5
