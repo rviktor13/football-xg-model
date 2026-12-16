@@ -11,9 +11,9 @@ Várható gól (expected goals, xG) modell **41 052 lövés** alapján, [StatsBo
 
 ## Adat és módszer
 - **Tanítás:** a top 5 európai liga 2015/16-os adatai (38 318 lövés)
-- **Teszt:** 2022-es VB és 2024-es Eb (2 734 lövés), vagyis későbbi, a tanításban nem szereplő tornák
-- **Kihagyva:** büntetők és szétlövés
-- **Jellemzők:** távolság, lövőszög, fejes, kapásból, nyomás alatt, szabadrúgás, kontra, védők a lövés útjában, kapus távolsága a kaputól
+- **Teszt:** 2022-es VB és 2024-es Eb (2 734 lövés)
+- **Kihagyva:** büntetők
+- **Jellemzők:** távolság, lövés szöge, fejes, kapásból, nyomás alatt, szabadrúgás, kontra, védők a lövés útjában, kapus távolsága a kaputól
 - **Modellek:** logisztikus regresszió és gradient boosting, konstans becsléssel és a StatsBomb saját xG-jével összevetve
 
 ## Eredmények
